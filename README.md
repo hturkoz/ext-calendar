@@ -1,4 +1,4 @@
-# for EspoCRM extensions: ext-calendar – Extended Calendar Tools for EspoCRM
+# for EspoCRM extensions: ext-calendar – Extended Calendar Tools
 
 ext-calendar is an extension for **EspoCRM** that enhances calendar management with PDF printing capabilities, shared availability search, and convenient event editing shortcuts.
 
@@ -55,4 +55,4 @@ A lightweight extension designed to make calendar planning, coordination, and sc
 
 ## License
 
-See LICENSE file.
+See the license in `LICENSE` file.
